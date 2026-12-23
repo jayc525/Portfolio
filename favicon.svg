@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Jai Chakkarwar</title>
+  <rect width="64" height="64" rx="15" fill="#354bc9"/>
+  <path fill="#fcfaf4" d="M15 15h19l-1 4h-4l-5 22c-1.6 7-6 10-12 10-5 0-8-3-8-7a4.5 4.5 0 1 1 9 0l-1 3c2 0 3-2 4-6l5-22h-7z"/>
+  <path fill="#fcfaf4" d="M58 17l-3 11h-4c1-6-1-10-5-10-6 0-11 10-11 20 0 6 3 8 7 8 3 0 5-2 7-5l2 2c-3 5-7 8-13 8-8 0-13-5-12-14 1-13 10-23 21-23 5 0 8 2 11 3z"/>
+  <circle cx="55" cy="47" r="4.5" fill="#ffbb43"/>
+</svg>
