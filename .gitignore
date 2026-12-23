@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.library-transfer/
+.ssr/
+Portfolio.html
+Portfolio.zip

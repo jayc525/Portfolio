@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke="#21211f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .steam {animation: drift 2s ease-in-out 2}
+  .short {animation-delay:.42s}
+  .eyes {transform-origin:214px 134px;animation:blink 4.6s linear}
+  .star {transform-box:fill-box;transform-origin:center;animation:twinkle 1.9s ease-in-out 2}
+  .right {animation-delay:.62s}
+  .code {stroke-dasharray:100;animation:draw .75s .35s ease-out backwards}
+}
+@keyframes drift {
+  0%,100% {opacity:1;transform:translate(0,0)}
+  50% {opacity:0;transform:translate(5px,-19px)}
+  51% {opacity:0;transform:translate(-3px,10px)}
+}
+@keyframes blink {
+  0%,30%,34%,83%,87%,100% {transform:scaleY(1)}
+  32%,85% {transform:scaleY(.08)}
+}
+@keyframes twinkle {
+  0%,100% {transform:scale(1)}
+  50% {transform:scale(.68) rotate(24deg);opacity:.5}
+}
+@keyframes draw {from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+</style>
+<defs><pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path stroke-width="1.4" d="M0 6L6 0"/></pattern></defs>
+<circle cx="262" cy="195" r="174" fill="#ffbb43" stroke="none"/>
+<path d="M22 342Q205 339 478 342M81 356h85m152 1h106M215 372h65"/>
+<path fill="#282825" d="M156 337q0-104 49-136l86-4q96 18 92 141Z"/>
+<path fill="#fffaf0" d="M191 126q-10-50 42-56 72-6 62 77 37-21 30 9-4 18-31 18l-3 36q-26 25-67 0l7-21q-45 2-40-63Z"/>
+<path fill="#21211f" d="M203 96q-36 9-32-14 2-13 20-15-10-24 21-20 12-34 45-10 33-15 37 16 42-1 30 31 28 22-7 51l-22 13-9-38q-26 9-31-19-32 27-52 5Z"/>
+<path d="M207 131l-8 22 14 1m5 15q13 0 17-9m67-2 10-6M190 115l11-3m24 0 15 3"/>
+<g stroke-width="3"><circle cx="193" cy="133" r="17"/><circle cx="233" cy="133" r="17"/><path d="M210 131h6m34 0 42-6"/></g>
+<path class="eyes" stroke-width="6" d="M195 131v5m34-5v5"/>
+<path stroke="#fffaf0" stroke-width="2" d="M280 80q6 14 22 10m-75-28q-10 11-23 9m104 188 8 41 27-3M214 220q40 33 87-2"/>
+<path fill="#fffaf0" d="M279 334q11-29 41-26l27-6 2 32Z"/>
+<path fill="#4459e8" d="M96 335 55 206q-3-10 9-10l183 3q9 0 12 11l37 124Z"/>
+<path fill="#fffaf0" d="M95 330h255q-1 11-13 11H109q-10 0-14-11Z"/>
+<path class="code" stroke="white" stroke-width="5" d="m158 255-10 10 16 9m22-19 15 10-10 9m-17 5 3-29"/>
+<path fill="#fffaf0" d="M375 269h64l-5 61q0 11-26 10t-27-9Z"/>
+<path d="M439 280q39-9 23 22-6 10-24 10"/>
+<path class="steam" d="M400 253c-23-24 21-28 0-54"/>
+<path class="steam short" d="M419 249q-10-10 2-25"/>
+<path stroke="#4459e8" d="m396 302 5 6 12-15"/>
+<path class="star" d="M88 72v40M69 92h39M81 84l15 16m-15 0 15-16"/>
+<path class="star right" d="M411 105v36m-18-18h36"/>
+<path d="M456 83v16m-8-8h16M39 147l17 14m-28 6 19 7"/>
+<path fill="url(#lines)" stroke="none" d="M230 188q34-2 46-13l-49 32Z"/>
+</svg>
